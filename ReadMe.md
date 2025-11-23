@@ -1,0 +1,1 @@
+<p>This is the Clone Website of Amazon.com using HTML and CSS</p>
